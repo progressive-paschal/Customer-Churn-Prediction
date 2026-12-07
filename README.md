@@ -1,4 +1,4 @@
-Customer Churn Prediction Using Machine Learning
+# Customer Churn Prediction Using Machine Learning
 
 Author: Ogbu Paschal
 Project Type: Machine Learning | Classification | Predictive Analytics
