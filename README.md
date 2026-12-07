@@ -127,9 +127,9 @@ Ogbu Paschal
 
 Biochemistry Graduate | AI & Machine Learning Enthusiast
 
-GitHub: https://github.com/
+GitHub: https://github.com/progressive-paschal
 
-Project Repository: https://github.com/ugwu-chisom/customer-churn-prediction
+Project Repository: https://github.com/progressive-paschal/Customer-Churn-Prediction
 
 ---
 
