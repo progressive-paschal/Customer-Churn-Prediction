@@ -4,7 +4,7 @@ Author: Ogbu Paschal
 Project Type: Machine Learning | Classification | Predictive Analytics
 Programming Language: Python
 
-1. Project Overview
+# 1. Project Overview
 
 Customer churn occurs when customers stop using a company's products or services. It is a major challenge for businesses because losing customers can result in reduced revenue and increased customer acquisition costs.
 
@@ -12,7 +12,7 @@ This project uses Machine Learning to predict whether a telecom customer is like
 
 The project explores two classification algorithms: Logistic Regression and Random Forest. A Streamlit web application allows users to enter customer information and receive a churn prediction.
 
-2. Project Objectives
+# 2. Project Objectives
 
 - Analyze customer information to understand churn patterns.
 - Perform data preprocessing and exploratory data analysis.
@@ -22,7 +22,7 @@ The project explores two classification algorithms: Logistic Regression and Rand
 - Build an interactive Streamlit application.
 - Demonstrate how predictive analytics can support customer retention strategies.
 
-3. Technologies and Tools
+# 3. Technologies and Tools
 
 Technology| Purpose
 Python| Programming language
@@ -35,7 +35,7 @@ Joblib| Model serialization
 Streamlit| Web application development
 Jupyter Notebook| Model development and experimentation
 
-4. Machine Learning Models
+# 4. Machine Learning Models
 
 This project explores two classification algorithms:
 
@@ -51,7 +51,7 @@ Random Forest Classifier
 - Captures relationships between customer characteristics.
 - Used by the Streamlit application for customer predictions.
 
-5. Features of the Application
+# 5. Features of the Application
 
 The interactive Streamlit application allows users to:
 
@@ -62,7 +62,7 @@ The interactive Streamlit application allows users to:
 - Predict whether a customer is likely to churn.
 - View an understandable prediction result.
 
-6. Project Structure
+# 6. Project Structure
 
 customer-churn-prediction/
 │
@@ -80,7 +80,7 @@ customer-churn-prediction/
 │
 └── LICENSE
 
-7. Installation and Setup
+# 7. Installation and Setup
 
 Clone the repository:
 
@@ -100,7 +100,7 @@ streamlit run churn_app.py
 
 The application will open in your browser.
 
-8. Business Applications
+# 8. Business Applications
 
 Customer churn prediction can help businesses:
 
@@ -111,7 +111,7 @@ Customer churn prediction can help businesses:
 - Reduce customer loss.
 - Support data-driven business decisions.
 
-9. Future Improvements
+# 9. Future Improvements
 
 - Hyperparameter tuning and model optimization.
 - Improved model evaluation and comparison.
@@ -121,7 +121,7 @@ Customer churn prediction can help businesses:
 - Improved interactive dashboard.
 - Deployment and continuous model improvement.
 
-10. Author
+# 10. Author
 
 Ogbu Paschal
 
