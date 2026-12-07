@@ -84,7 +84,7 @@ customer-churn-prediction/
 
 Clone the repository:
 
-git clone https://github.com/ugwu-chisom/customer-churn-prediction.git
+git clone https://github.com/progressive-paschal/Customer-Churn-Prediction.git
 
 Navigate into the project directory:
 
